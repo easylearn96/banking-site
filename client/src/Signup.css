@@ -1,0 +1,59 @@
+/* ============================================
+   SIGNUP PAGE — Light Theme
+   ============================================ */
+
+.signup-page { display: flex; min-height: 100vh; }
+
+/* LEFT PANEL — navy */
+.signup-left {
+  flex: 0 0 360px; position: relative; overflow: hidden;
+  background: linear-gradient(160deg, #0d1a2e 0%, #1a2a4a 100%);
+  display: flex; align-items: center; justify-content: center;
+  padding: 80px 48px;
+  border-right: 1px solid rgba(255,255,255,0.05);
+}
+.signup-left-orb {
+  position: absolute; width: 360px; height: 360px;
+  background: radial-gradient(circle, rgba(184,146,42,0.1) 0%, transparent 70%);
+  top: -80px; right: -80px; border-radius: 50%; pointer-events: none;
+}
+.signup-brand { position: relative; z-index: 1; }
+.signup-brand-logo {
+  display: flex; align-items: center; gap: 10px;
+  font-family: 'Playfair Display', serif; font-size: 0.9rem; font-weight: 700;
+  letter-spacing: 3px; color: var(--gold); margin-bottom: 36px;
+}
+.signup-brand h2 { font-size: 2.1rem; color: #fff; line-height: 1.15; margin-bottom: 16px; }
+.signup-brand p { font-size: 0.9rem; color: rgba(255,255,255,0.55); line-height: 1.7; margin-bottom: 32px; }
+.signup-perks { display: flex; flex-direction: column; gap: 12px; }
+.signup-perk { display: flex; align-items: center; gap: 10px; font-size: 0.86rem; color: rgba(255,255,255,0.6); }
+.perk-dot { color: var(--gold); font-size: 0.7rem; }
+
+/* RIGHT PANEL — white */
+.signup-right {
+  flex: 1; background: #ffffff;
+  display: flex; align-items: center; justify-content: center;
+  padding: 60px 48px; overflow-y: auto;
+}
+.signup-form-card { width: 100%; max-width: 680px; animation: fadeInUp 0.5s ease forwards; }
+.signup-form-header { margin-bottom: 32px; }
+.signup-form-header h1 { font-size: 2rem; font-weight: 700; color: var(--text-primary); margin-bottom: 8px; }
+.signup-form-header p { font-size: 0.9rem; color: var(--text-muted); }
+.signup-form { display: flex; flex-direction: column; gap: 20px; }
+.signup-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.bank-select {
+  appearance: none; -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%237888a8' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 14px center;
+  padding-right: 36px !important; cursor: pointer;
+}
+.bank-select option { background: #fff; color: var(--text-primary); }
+.signup-submit-btn { width: 100%; justify-content: center; padding: 14px !important; font-size: 1rem !important; margin-top: 8px; border-radius: 10px !important; gap: 8px; }
+
+@media (max-width: 900px) {
+  .signup-page { flex-direction: column; }
+  .signup-left { flex: none; padding: 60px 32px 40px; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .signup-right { padding: 40px 24px 60px; background: #f8fafd; }
+  .signup-form-row { grid-template-columns: 1fr; }
+}
